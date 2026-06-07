@@ -1,0 +1,5 @@
+Best Found At Epoch: 99
+Phase: 2
+Val Loss: 1.6649
+BLEU-1: 0.5064
+BLEU-4: 0.0000

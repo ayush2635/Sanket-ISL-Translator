@@ -1,0 +1,22 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Large Datasets
+Dataset/INCLUDE_DATASET/
+Dataset/*.zip
+Dataset/*.mp4
+
+# Large Model Weights and Checkpoints
+"Sanket - ISL Translator/weights/*.pth"
+"Sanket Training Scripts/model-training-checkpoints/*.pth"
+*.pt
+*.pth
+*.h5
+
+# Python Caches
+__pycache__/
+"Sanket - ISL Translator/cache/"
+*.pyc
+.ipynb_checkpoints/

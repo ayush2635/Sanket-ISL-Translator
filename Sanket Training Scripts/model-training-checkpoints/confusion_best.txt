@@ -1,0 +1,11 @@
+Top Confused Pairs (Best Epoch 99):
+  "he" → predicted as "she" (4 times)
+  "I" → predicted as "you" (4 times)
+  "Wife" → predicted as "Husband" (4 times)
+  "Girl" → predicted as "Boy" (3 times)
+  "Father" → predicted as "Baby" (3 times)
+  "Red" → predicted as "Colour" (3 times)
+  "bad" → predicted as "good" (3 times)
+  "Suit" → predicted as "Shirt" (3 times)
+  "Man" → predicted as "Boy" (3 times)
+  "tall" → predicted as "old" (3 times)

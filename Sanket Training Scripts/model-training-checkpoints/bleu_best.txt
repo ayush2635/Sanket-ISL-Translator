@@ -1,0 +1,4 @@
+Best Epoch: 99
+Val Loss: 1.664877
+BLEU-1: 0.5064
+BLEU-4: 0.0000
